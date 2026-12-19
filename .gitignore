@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.bin
+*.tmp
+*.log
+*.key
+*.pem
+*.ppk
+*.backup
+*.rsc
+.env*
+.ssh/
+id_*
+*.zip
